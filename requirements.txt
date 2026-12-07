@@ -1,0 +1,19 @@
+# Dependances du projet de detection de fraude (Python 3.11+)
+# Versions testees. Installer avec :  pip install -r requirements.txt
+
+# --- Traitement des donnees ---
+pandas==2.2.2
+numpy==1.26.4
+duckdb==2.0.0
+pyarrow==16.1.0          # lecture/ecriture Parquet
+
+# --- Modelisation ---
+scikit-learn==1.6.1
+xgboost==3.0.0
+joblib==1.4.2            # serialisation du modele
+
+# --- Visualisation ---
+matplotlib==3.9.2
+
+# --- Execution des notebooks ---
+jupyterlab==4.6.4

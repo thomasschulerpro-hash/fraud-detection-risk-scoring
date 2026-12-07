@@ -1,0 +1,30 @@
+# Environnements Python
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+
+# Donnees du projet : ne pas publier les CSV
+data/raw/
+data/processed/
+
+# Fichiers temporaires
+*.log
+.env
+
+# Modeles entraines
+models/
+*.pkl
+*.joblib
+
+# Artefacts generes par Anaconda / Jupyter
+anaconda_projects/
+.virtual_documents/
+
+# Volet reporting mis de cote pour l'instant (conserve en local)
+notebooks/04_preparation_power_bi.ipynb
+reports/guide_rapport_powerbi.md
+reports/maquette_rapport.html
+reports/Projet_Report.pbix
+
+# Tables de resultats regenerees par le notebook 03 (le rapport .md reste versionne)
+reports/*.csv
